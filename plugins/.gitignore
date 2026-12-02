@@ -1,0 +1,40 @@
+node_modules/
+lib/
+.cache/
+*.tgz
+pnpm-debug.log
+.env
+.env.*
+!.env.example
+# System-level deployment assets live in ../runtime; a copy under this
+# workspace is a stray docker context, never a plugin package.
+runtime/
+
+# Publish plugin sources separately from release archives.
+/tgz/
+# Keep development tests, fixtures and test output local.
+test/
+tests/
+__tests__/
+spec/
+specs/
+e2e/
+fixtures/
+__fixtures__/
+__mocks__/
+__snapshots__/
+*.test.*
+*.spec.*
+*-tests.mjs
+test_*.py
+*_test.py
+*_test.go
+vitest.config.*
+vitest.workspace.*
+jest.config.*
+playwright.config.*
+coverage/
+playwright-report/
+test-results/
+.pytest_cache/
+/packages/chart-image/docs/ACCEPTANCE.md
